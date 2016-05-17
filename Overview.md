@@ -30,7 +30,7 @@ The [[Libvirt_hypervisor]] page provides further implementation details.
 The `Communicator` interface provides methods to send messages and get received messages.
 These and a lot more functionalities are implemented by the `MQTT_communicator`.
 The `MQTT_communicator` uses the MQTT protocol or more precisely the mosquitto library for communication.
-Further information about the `MQTT_communicator` can be found [[here|MQTT_communicator]].
+Further information about the `MQTT_communicator` can be found [[here|https://github.com/fast-project/fast-lib/wiki/MQTT_communicator]].
 
 ### Tasks and Task_container
 
